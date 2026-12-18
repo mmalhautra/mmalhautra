@@ -1,24 +1,25 @@
-# Mahesh Malhautra
-**Principal Enterprise Cloud & AI Governance Architect** | *Critical Telecommunications Resilience & Federal Supply-Chain Compliance*
+# Mahesh Malhautra — Enterprise Cloud Architecture & Deterministic AI Governance
+
+Independent open-source research and reference implementations focused on **U.S. critical telecommunications infrastructure resilience** and **deterministic AI compliance guardrails** for federal supply-chain and GovCon workflows.
 
 ---
 
-### Focus Areas
-With **22+ years of enterprise architecture, data management, and large-scale cloud transformation experience**, my independent open-source and technical research focuses on codifying repeatable, vendor-agnostic standards for critical U.S. digital infrastructure:
+## Featured Open-Source Research Initiatives
 
-* **Critical Telecommunications Cloud Resilience:** Zero-downtime dual-run Change Data Capture (CDC) migration architectures, cryptographic SHA-256 cutover parity gating, and FCC NORS / CPNI / PCI-DSS reliability controls (derived from leading **750+ legacy-to-GCP workload migrations** and national clearinghouse/subscriber data platforms).
-* **Deterministic AI Governance for Federal Supply Chains (GovCon):** Hybrid neuro-symbolic verification engines that eliminate LLM hallucinations, enforce Contract Line Item Number (CLIN) arithmetic parity, and verify **FAR/DFARS, NIST SP 800-171, and CMMC 2.0** compliance readiness for U.S. small and mid-sized federal contractors.
+### 1. Telecom Cloud Resilience & Zero-Downtime Cutover Blueprint
+[![Deterministic Verification CI](https://github.com)](https://github.com)
+
+Vendor-agnostic reference architecture, deterministic telemetry validation engine, and adaptive circuit-breaker containment aligned with **FCC DIRS**, **CISA**, and **NIST SP 800-53**.
+* **Repository:** [telecom-cloud-resilience-blueprint](https://github.com) (`v0.1.0-research-baseline`)
+* **Key Artifacts:** [Standards Mapping](https://github.com) · [System Architecture](https://github.com) · [5k-Event Benchmark Report](https://github.com) · [Research Log](https://github.com)
+
+### 2. Deterministic GovCon AI Compliance Guardrails
+[![GovCon AI Guardrails CI](https://github.com)](https://github.com)
+
+Deterministic pre-submission verification gate, FAR/DFARS anti-hallucination validator, CUI/PII interception engine, and SHA-256 tamper-evident audit logger aligned with **NIST AI RMF 1.0**, **NIST SP 800-171**, and **FedRAMP High**.
+* **Repository:** [deterministic-govcon-ai-guardrails](https://github.com) (`v0.1.0-research-baseline`)
+* **Key Artifacts:** [NIST & FedRAMP Matrix](https://github.com) · [Guardrail Architecture](https://github.com) · [5k-Prompt Benchmark Report](https://github.com) · [Research Log](https://github.com)
 
 ---
 
-### Featured Open-Source Repositories (`v1.1.0`)
-
-| Repository | Focus Domain | Key Artifacts & Empirical Benchmarks |
-| :--- | :--- | :--- |
-| **[telecom-cloud-resilience-blueprint](https://github.com)** | Critical Telecom Cloud Migrations & Data Integrity | • Zero-downtime dual-run cutover validator CLI<br>• Technical Whitepaper (`docs/whitepaper.md`)<br>• FCC NORS / CPNI / SOX / PCI-DSS Control Matrix<br>• **10,000-record benchmark:** `100.00%` drift recall at `>65,000 records/sec` |
-| **[deterministic-govcon-ai-guardrails](https://github.com)** | Federal Procurement & Anti-Hallucination AI Rules | • Deterministic FAR/DFARS & CLIN compliance auditor CLI<br>• Neuro-Symbolic AI Governance Whitepaper (`docs/whitepaper.md`)<br>• NIST SP 800-171 / CMMC 2.0 / NIST AI RMF Matrix<br>• **10,000-solicitation benchmark:** `100.00%` flaw recall at `>125,000 docs/sec` |
-
----
-
-### Governance & Licensing
-All architectures, whitepapers, regulatory mappings, and validation engines published under this profile are released under the **Apache License 2.0** for open industry adoption and use **100% synthetic, vendor-neutral datasets**.
+*All datasets, telemetry payloads, and federal solicitation samples across these repositories are 100% synthetic and reproducible.*

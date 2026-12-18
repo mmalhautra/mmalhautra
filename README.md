@@ -7,7 +7,7 @@ Independent open-source research and reference implementations focused on **U.S.
 ## Featured Open-Source Research Initiatives
 
 ### 1. Telecom Cloud Resilience & Zero-Downtime Cutover Blueprint
-[![Deterministic Verification CI](https://github.com)](https://github.com)
+[![Deterministic Verification CI]([https://github.com](https://github.com/mmalhautra/telecom-cloud-resilience-blueprint))]([https://github.com](https://github.com/mmalhautra/telecom-cloud-resilience-blueprint))
 
 Vendor-agnostic reference architecture, deterministic telemetry validation engine, and adaptive circuit-breaker containment aligned with **FCC DIRS**, **CISA**, and **NIST SP 800-53**.
 * **Repository:** [telecom-cloud-resilience-blueprint](https://github.com) (`v0.1.0-research-baseline`)

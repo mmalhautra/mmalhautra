@@ -14,6 +14,7 @@ With **22+ years of enterprise architecture, data management, and large-scale te
 ### Primary Open-Source Initiative (`v1.1.0`)
 
 #### **[Critical Telecom Cloud Resilience Blueprint](https://github.com)**
+[![Deterministic Verification CI](https://github.com/mmalhautra/telecom-cloud-resilience-blueprint/actions/workflows/ci.yml/badge.svg)](https://github.com/mmalhautra/telecom-cloud-resilience-blueprint/actions/workflows/ci.yml)
 * **Architecture & Technical Whitepaper (`docs/whitepaper.md`):** Four-phase dual-run CDC and weighted canary cutover methodology eliminating single-point-of-failure transitions.
 * **Deterministic Cutover Validator CLI (`validator/cutover_validator.py`):** Zero-dependency Python validation gate enforcing bit-for-bit SHA-256 parity across subscriber IDs, Local Routing Numbers (LRNs), routing gateways, and CPNI masking flags prior to live traffic cutover.
 * **Federal Regulatory Control Matrix (`research/regulatory_mapping.md`):** Direct statutory mapping across FCC NORS, CPNI, CISA Critical Infrastructure guidelines, SOX, and PCI-DSS.
